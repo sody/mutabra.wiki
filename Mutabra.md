@@ -1,0 +1,1 @@
+Mutabra is a web based online Collectible Card Game (CCG). The core game play consists of text quests, collecting different cards and build deck to battle with it. The main difference from other CCGs is community moderated content - possibility to create your own sandbox location with its own quests and cards.
